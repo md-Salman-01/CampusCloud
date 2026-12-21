@@ -46,11 +46,14 @@ The platform aims to:
 - **HTML5 & CSS3**
 	
 
-📸 Project Preview
+📸 Project Preview.
 
-![alt text](image.png)
-![](image-1.png)
-![alt text](image-2.png)
+## 📸 Project Preview
+
+![Student Dashboard](./screenshots/Login.png)
+
+![Teacher Dashboard](./screenshots/teacher-dashboard.png)
+
 
 
 🏗️ Project Architecture
