@@ -1,4 +1,4 @@
-🎓 CampusCloud – College Resource Management Portal
+# **🎓 CampusCloud – College Resource Management Portal**
 
 📌 Project Overview
 
@@ -37,17 +37,14 @@ The platform aims to:
 
 🛠️ Technologies Used
 
-Technology   	Purpose
-React.js	    Frontend development
-Vite	        Development and build tool
-JavaScript	    Application functionality
-Tailwind CSS	UI styling
-React Router	Navigation and routing
-Firebase        Authentication User authentication
-Cloud           Firestore Database management
-Firebase        Security Rules Access control
-Vercel	        Deployment
-Git & GitHub	Version control
+- **React.js**
+- **JavaScript (ES6+)**
+- **Tailwind CSS**
+- **Firebase**
+- **Firebase Authentication**
+- **Cloud Firestore**
+- **HTML5 & CSS3**
+	
 
 📸 Project Preview
 
@@ -58,30 +55,30 @@ Git & GitHub	Version control
 
 🏗️ Project Architecture
 
-Student Dashboard
-
+**Student Dashboard**
 Provides a dedicated workspace for students to access their college-related information.
 
-Teacher Dashboard
+**Teacher Dashboard**
 Provides a separate workspace for teachers.
 
-Authentication
+**Authentication**
 Firebase Authentication handles user authentication.
 
-Protected Routes
+**Protected Routes**
 React Router and authentication checks restrict access to authorized user areas.
 
-Database Management
+**Database Management**
 Cloud Firestore stores application data, including:
 - Users
 - Subjects
 - Attendance
 - Assignments
 
-Security
+**Security**
 Firebase Security Rules enforce role-based data access.
 
 🚀 Deployment
+
 The application is deployed using Vercel.
 
 Git-based deployments and environment variables are used for application configuration.
