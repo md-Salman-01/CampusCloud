@@ -22,7 +22,7 @@ The platform aims to:
 - Improve communication and accessibility through a responsive interface.
 - Reduce manual administrative work and improve overall efficiency.
 
-✨ Features.
+## ✨ Features.
 
 - 👨‍🎓 Separate Student Dashboard.
 - 👨‍🏫 Separate Teacher Dashboard.
@@ -35,7 +35,7 @@ The platform aims to:
 - 📱 Responsive user interface.
 - 🚀 Deployed using Vercel.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - **React.js**
 - **JavaScript (ES6+)**
@@ -46,8 +46,6 @@ The platform aims to:
 - **HTML5 & CSS3**
 	
 
-📸 Project Preview.
-
 ## 📸 Project Preview
 
 ![Student Dashboard](./screenshots/Login.png)
@@ -56,7 +54,7 @@ The platform aims to:
 
 
 
-🏗️ Project Architecture
+## 🏗️ Project Architecture
 
 **Student Dashboard**
 Provides a dedicated workspace for students to access their college-related information.
@@ -80,13 +78,13 @@ Cloud Firestore stores application data, including:
 **Security**
 Firebase Security Rules enforce role-based data access.
 
-🚀 Deployment
+## 🚀 Deployment
 
 The application is deployed using Vercel.
 
 Git-based deployments and environment variables are used for application configuration.
 
-🔮 Future Improvements.
+## 🔮 Future Improvements.
 
 - Real-time attendance tracking.
 - Assignment submission functionality.
