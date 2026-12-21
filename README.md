@@ -56,27 +56,24 @@ The platform aims to:
 
 ## 🏗️ Project Architecture
 
-**Student Dashboard**
+**Student Dashboard:** <br>
 Provides a dedicated workspace for students to access their college-related information.
 
-**Teacher Dashboard**
-Provides a separate workspace for teachers.
+**Teacher Dashboard:** <br>
+Provides a separate workspace for teachers to manage their activities.
 
-**Authentication**
-Firebase Authentication handles user authentication.
+**Authentication:**  <br>
+Firebase Authentication handles secure user login and authentication.
 
-**Protected Routes**
+**Protected Routes:**  <br>
 React Router and authentication checks restrict access to authorized user areas.
 
-**Database Management**
-Cloud Firestore stores application data, including:
-- Users
-- Subjects
-- Attendance
-- Assignments
+**Database Management:** <br> 
+Cloud Firestore stores and manages application data.
 
-**Security**
+**Security** <br>
 Firebase Security Rules enforce role-based data access.
+
 
 ## 🚀 Deployment
 
