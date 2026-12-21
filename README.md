@@ -1,6 +1,6 @@
 # **🎓 CampusCloud – College Resource Management Portal**
 
-📌 Project Overview
+## 📌 Project Overview
 
 CampusCloud is a role-based college resource management portal developed using React.js and Firebase.
 
@@ -8,7 +8,7 @@ The platform provides separate dashboards for students and teachers, allowing us
 
 It offers a responsive interface with organized sections for managing college-related information.
 
-🎯 Project Objective
+## 🎯 Project Objective
 
 The main objective of CampusCloud is to develop a centralized college resource management portal that simplifies academic and administrative activities.
 
@@ -56,22 +56,22 @@ The platform aims to:
 
 ## 🏗️ Project Architecture
 
-**Student Dashboard:** <br>
+**Student Dashboard:** --
 Provides a dedicated workspace for students to access their college-related information.
 
-**Teacher Dashboard:** <br>
+**Teacher Dashboard:** --
 Provides a separate workspace for teachers to manage their activities.
 
-**Authentication:**  <br>
+**Authentication:** --
 Firebase Authentication handles secure user login and authentication.
 
-**Protected Routes:**  <br>
+**Protected Routes:** -- 
 React Router and authentication checks restrict access to authorized user areas.
 
-**Database Management:** <br> 
+**Database Management:** -- 
 Cloud Firestore stores and manages application data.
 
-**Security** <br>
+**Security** --
 Firebase Security Rules enforce role-based data access.
 
 
