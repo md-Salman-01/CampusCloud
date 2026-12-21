@@ -48,7 +48,7 @@ The platform aims to:
 
 ## 📸 Project Preview
 
-![Student Dashboard](./screenshots/Login.png)
+![Login Dashboard](./screenshots/Login.png)
 
 ![Teacher Dashboard](./screenshots/teacher-dashboard.png)
 
